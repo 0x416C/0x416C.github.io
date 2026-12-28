@@ -1,5 +1,5 @@
 # Portfolio - Aloïs Albingre
-**Engineering Student | Interaction Design & Embedded Systems**
+**Engineering Student | Electronics & Embedded Systems**
 
 Welcome to my portfolio! This space reflects my technical journey.
 
